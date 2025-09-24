@@ -1,0 +1,111 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f6fa;
+    display: flex;
+    flex-direction: column; /* Title on top, calculator below */
+    align-items: center;
+    padding: 30px;
+}
+
+/* Title */
+h1 {
+    text-align: center;
+    font-size: 28px;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+/* Main Container (Flexbox for input & output) */
+.main-container {
+    background-color: #ffffff;
+    padding: 20px 30px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+    display: flex;
+    gap: 20px;   /* space between input and output sections */
+    align-items: flex-start;
+    width: 600px;
+    max-width: 95%;
+}
+
+/* Input Section */
+.input-section {
+    flex: 1;
+}
+
+.form-control {
+    margin-bottom: 15px;
+}
+
+label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #333;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.input-field {
+    width: 100%;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    text-align: right;
+    outline: none;
+    margin-bottom: 10px;
+}
+
+.input-field:focus {
+    border-color: #4CAF50;
+}
+
+/* Buttons */
+.operation-btn {
+    background-color: #4CAF50;
+    border: none;
+    color: white;
+    padding: 8px 14px;
+    margin: 4px 3px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.2s;
+}
+
+.operation-btn:hover {
+    background-color: #45a049;
+}
+
+/* Output Section */
+.output-section {
+    flex: 0.7;
+}
+
+.result-section {
+    background: #f0f0f0;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.result-section p {
+    font-size: 14px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.result-value {
+    font-size: 20px;
+    font-weight: bold;
+    color: #2c3e50;
+}

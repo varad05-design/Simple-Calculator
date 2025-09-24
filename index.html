@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+        <h1>Calculator</h1>
+        <div class="main-container">
+            <div class="input-section">
+                <div class="form-control">
+                    <label for="first-number">Enter first number</label>
+                    <input type="number" class="input-field" id="first-number" placeholder="0.00"><br><br>
+                    <label for="second-number">Enter second number</label>
+                    <input type="number"class="input-field" id="second-number" placeholder="0.00">
+                </div>
+                <div class="form-control">
+                    <p>Select Operation</p>
+                    <button type="button" class="operation-btn" value="+">+</button>
+                    <button type="button" class="operation-btn" value="-">-</button>
+                    <button type="button" class="operation-btn" value="*">*</button>
+                    <button type="button" class="operation-btn" value="/">/</button>
+                </div>
+            </div>
+            <div class="output-section">
+                <div class="result-section">
+                    <p>Your Result</p>
+                    <div class="result-value">
+                        <span id="result-display">0.00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+        <script src="script.js" charset="UTF-8"></script>
+</body>
+</html>
